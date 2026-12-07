@@ -272,3 +272,70 @@ footer p {
         text-align: center;
     }
 }
+
+
+/* workout partner profiles */
+
+.partner-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin: 40px 0;
+}
+
+.partner-card {
+    background-color: #1a1922;
+    border: 1px solid #393344;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.partner-card:hover {
+    border-color: #b56aff;
+    transform: translateY(-5px);
+}
+
+.partner-avatar {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #b56aff;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+}
+
+.partner-card h3 {
+    color: #b56aff;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.partner-card p {
+    color: #dddddd;
+    text-align: left;
+    font-size: 14px;
+    margin: 12px 0;
+}
+
+.partner-button {
+    background-color: #b56aff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 18px;
+    margin-top: 15px;
+    width: 100%;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.partner-button:hover {
+    background-color: #9747df;
+}
