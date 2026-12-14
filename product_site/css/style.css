@@ -89,8 +89,8 @@ p {
     float: left;
     width: 80%;
     box-sizing: border-box;
-    margin: 25px 10%;
-    padding: 25px;
+    margin: 50px 10%;
+    padding: 50px;
     background-color: #17151e;
     border: 1px solid #392849;
     border-radius: 10px;
@@ -271,6 +271,12 @@ footer p {
         float: none;
         text-align: center;
     }
+
+    .header #theme-toggle {
+    float: none;
+    display: block;
+    margin: 10px auto;
+}
 }
 
 
@@ -338,4 +344,185 @@ footer p {
 
 .partner-button:hover {
     background-color: #9747df;
+}
+
+
+/* light theme */
+
+/* page background and text */
+body.light-theme {
+    background-color: #f4f2f8;
+    color: #222222;
+}
+
+/* navigation bar */
+body.light-theme .header {
+    background-color: #ffffff;
+    border-bottom: 2px solid #b56aff;
+}
+
+body.light-theme .header a {
+    color: #333333;
+}
+
+body.light-theme .header a:hover {
+    background-color: #eee5f7;
+    color: #7028a8;
+}
+
+body.light-theme .header a.active {
+    background-color: #7028a8;
+    color: white;
+}
+
+body.light-theme .header h1 {
+    color: #9145cc;
+}
+
+/* main content container */
+body.light-theme .content {
+    background-color: #ffffff;
+    border: 1px solid #e5dced;
+}
+
+/* welcome heading container */
+body.light-theme .content header {
+    background-color: #f0e7fa;
+    border-bottom: 2px solid #b56aff;
+    border-radius: 8px;
+}
+
+body.light-theme .content header h1 {
+    color: #7028a8;
+}
+
+body.light-theme .content header p {
+    color: #444444;
+}
+
+/* main headings */
+body.light-theme h1,
+body.light-theme h2 {
+    color: #9145cc;
+}
+
+/* paragraphs */
+body.light-theme p,
+body.light-theme li {
+    color: #444444;
+}
+
+/* workout partner cards */
+body.light-theme .partner-card {
+    background-color: #ffffff;
+    border: 1px solid #e2d6ed;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+body.light-theme .partner-card:hover {
+    border-color: #b56aff;
+}
+
+body.light-theme .partner-card h3 {
+    color: #9145cc;
+}
+
+body.light-theme .partner-card p {
+    color: #444444;
+}
+
+/* partner avatars */
+body.light-theme .partner-avatar {
+    background-color: #9145cc;
+    color: #ffffff;
+}
+
+/* partner buttons */
+body.light-theme .partner-button {
+    background-color: #9145cc;
+    color: #ffffff;
+}
+
+body.light-theme .partner-button:hover {
+    background-color: #7028a8;
+}
+
+/* other sections and containers */
+body.light-theme .feature,
+body.light-theme #membership-calculator {
+    background-color: #ffffff;
+    color: #222222;
+    border-color: #e5dced;
+}
+
+/* footer */
+body.light-theme footer {
+    background-color: #ffffff;
+    border-top: 1px solid #e5dced;
+}
+
+body.light-theme footer p {
+    color: #555555;
+}
+
+/* tables */
+body.light-theme table {
+    background-color: #ffffff;
+    color: #222222;
+}
+
+body.light-theme th {
+    background-color: #eee5f7;
+    color: #7028a8;
+}
+
+body.light-theme td {
+    color: #333333;
+    border-color: #e5dced;
+}
+
+/* input fields */
+body.light-theme input,
+body.light-theme textarea,
+body.light-theme select {
+    background-color: #ffffff;
+    color: #222222;
+    border-color: #cccccc;
+}
+
+/* regular buttons */
+body.light-theme button {
+    background-color: #9145cc;
+    color: #ffffff;
+}
+
+body.light-theme button:hover {
+    background-color: #7028a8;
+}
+
+/* links */
+body.light-theme a:link,
+body.light-theme a:visited {
+    color: #7028a8;
+}
+
+body.light-theme .content nav {
+    background-color: #f0e7fa;
+    border: 1px solid #e5dced;
+    border-radius: 8px;
+}
+
+body.light-theme .content nav h2 {
+    color: #7028a8;
+}
+
+body.light-theme .content nav a {
+    color: #7028a8;
+}
+
+
+/* theme button positioning */
+.header #theme-toggle {
+    float: right;
+    margin: 7px 10px;
 }
